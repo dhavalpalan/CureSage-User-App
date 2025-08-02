@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "235079464597",
+    "project_id": "curesagev2",
+    "storage_bucket": "curesagev2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235079464597:android:8036dbd728a1b76be58d9c",
+        "android_client_info": {
+          "package_name": "com.dhaval.curesage"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "235079464597-ji3gjtbtr7jmosl4557vhdgm5057pr5s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dhaval.curesage",
+            "certificate_hash": "908f98be788a07288cfb4babc0e2748e3ecfcc25"
+          }
+        },
+        {
+          "client_id": "235079464597-23n9ami9mmc3551p2lu11vi5449jij13.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAi57SWpQZbSwtsoJA_Z4S3kjWHDBtnY-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "235079464597-23n9ami9mmc3551p2lu11vi5449jij13.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "235079464597-c6bcatc8m32ops1d9huhvsqlrig93725.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.curesage"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235079464597:android:f7bcff25b61fef59e58d9c",
+        "android_client_info": {
+          "package_name": "com.example.curesage"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "235079464597-23n9ami9mmc3551p2lu11vi5449jij13.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAi57SWpQZbSwtsoJA_Z4S3kjWHDBtnY-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "235079464597-23n9ami9mmc3551p2lu11vi5449jij13.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "235079464597-c6bcatc8m32ops1d9huhvsqlrig93725.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.curesage"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
